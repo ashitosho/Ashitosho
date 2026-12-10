@@ -23,7 +23,6 @@ Data Consultant at NDSA Inc (since Sep 2024): databases, SQL reporting and dashb
 
 ## Portfolio and contact
 
-- Portfolio site: https://YOUR-USERNAME.github.io
+- Portfolio site: https://ashitosho.github.io
 - CV: [Ashitosh_Ori_CV.pdf](Ashitosh_Ori_CV.pdf)
 - Email: Ashitosh.ori@outlook.com
-
